@@ -1,0 +1,7 @@
+ravdess-emotional-speech-audio.zip
+ravdess_data/
+logs/
+*.wav
+*.keras
+*.csv
+__pycache__/
